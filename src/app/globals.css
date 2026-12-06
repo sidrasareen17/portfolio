@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #040508;
+    color: #f4f5f7;
+  }
+
+  body {
+    background-color: #040508;
+    color: #f4f5f7;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: rgba(200, 255, 0, 0.28);
+    color: #ffffff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #040508;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1d2436;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #33405e;
+  }
+}
+
+@layer components {
+  .btn-primary-cyber {
+    @apply relative inline-flex items-center justify-center gap-2.5 overflow-hidden rounded-full bg-lime-electric px-7 py-3.5 text-sm font-semibold tracking-tight text-obsidian-950 transition-all duration-300 hover:bg-lime-soft hover:shadow-lime-glow active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-electric focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian-950;
+  }
+
+  .btn-secondary-glass {
+    @apply relative inline-flex items-center justify-center gap-2.5 rounded-full border border-violet-pulse/40 bg-violet-pulse/10 px-7 py-3.5 text-sm font-medium tracking-tight text-violet-soft backdrop-blur-md transition-all duration-300 hover:border-violet-pulse hover:bg-violet-pulse/20 hover:text-white hover:shadow-violet-glow active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-pulse focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian-950;
+  }
+
+  .btn-ghost-editorial {
+    @apply relative inline-flex items-center justify-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-medium tracking-tight text-zinc-100 backdrop-blur-md transition-all duration-300 hover:border-lime-electric/50 hover:bg-white/[0.08] hover:text-white active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-electric focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian-950;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background: linear-gradient(
+      145deg,
+      rgba(18, 23, 36, 0.74) 0%,
+      rgba(8, 11, 18, 0.9) 100%
+    );
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.085);
+  }
+
+  .glass-panel-hover {
+    transition: border-color 0.35s ease, transform 0.35s ease, box-shadow 0.35s ease;
+  }
+
+  .glass-panel-hover:hover {
+    border-color: rgba(200, 255, 0, 0.34);
+    box-shadow: 0 24px 60px -24px rgba(200, 255, 0, 0.2);
+  }
+
+  .text-gradient-lime {
+    background: linear-gradient(120deg, #f8fafc 8%, #c8ff00 58%, #a78bfa 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .perspective-1200 {
+    perspective: 1200px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,74 @@
+21:38:54  [main] 	Initializing Control Panel
+21:38:54  [main] 	Windows Version:  Enterprise  64-bit
+21:38:55  [main] 	XAMPP Version: ???
+21:38:55  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+21:38:55  [main] 	You are not running with administrator rights! This will work for
+21:38:55  [main] 	most application stuff but whenever you do something with services
+21:38:55  [main] 	there will be a security dialogue or things will break! So think 
+21:38:55  [main] 	about running this application with administrator rights!
+21:38:55  [main] 	XAMPP Installation Directory: "c:\users\dell e7480\onedrive\desktop\new folder (2)\"
+21:38:55  [main] 	WARNING: Your install directory contains spaces.  This may break programs/scripts
+21:38:55  [main] 	WARNING: Your install directory contains special characters.  This may break programs/scripts
+21:38:55  [main] 	Checking for prerequisites
+21:38:58  [main] 	All prerequisites found
+21:38:58  [main] 	Initializing Modules
+21:38:58  [Apache] 	Problem detected: Apache Not Found!
+21:38:58  [Apache] 	Disabling Apache buttons
+21:38:58  [Apache] 	Run this program from your XAMPP root directory!
+21:38:58  [mysql] 	Problem detected: MySQL Not Found!
+21:38:58  [mysql] 	Disabling MySQL buttons
+21:38:58  [mysql] 	Run this program from your XAMPP root directory!
+21:38:58  [filezilla] 	Problem detected: FileZilla Not Found!
+21:38:58  [filezilla] 	Disabling FileZilla buttons
+21:38:58  [filezilla] 	Run this program from your XAMPP root directory!
+21:38:58  [mercury] 	Problem detected: Mercury Not Found!
+21:38:58  [mercury] 	Disabling Mercury buttons
+21:38:58  [mercury] 	Run this program from your XAMPP root directory!
+21:38:58  [Tomcat] 	Problem detected: Tomcat Not Found!
+21:38:58  [Tomcat] 	Disabling Tomcat buttons
+21:38:58  [Tomcat] 	Run this program from your XAMPP root directory!
+21:38:58  [Tomcat] 	Problem detected: Required Tool catalina_start.bat Not Found!
+21:38:58  [Tomcat] 	Problem detected: Required Tool catalina_stop.bat Not Found!
+21:38:58  [Tomcat] 	Problem detected: Required Tool catalina_service.bat Not Found!
+21:38:58  [main] 	Starting Check-Timer
+21:38:58  [main] 	Control Panel Ready
+00:01:19  [main] 	Deinitializing Modules
+00:01:19  [main] 	Deinitializing Control Panel
+
+19:12:52  [main] 	Initializing Control Panel
+19:12:52  [main] 	Windows Version:  Enterprise  64-bit
+19:12:53  [main] 	XAMPP Version: ???
+19:12:53  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+19:12:53  [main] 	You are not running with administrator rights! This will work for
+19:12:53  [main] 	most application stuff but whenever you do something with services
+19:12:53  [main] 	there will be a security dialogue or things will break! So think 
+19:12:53  [main] 	about running this application with administrator rights!
+19:12:53  [main] 	XAMPP Installation Directory: "c:\users\dell e7480\onedrive\desktop\new folder (2)\"
+19:12:53  [main] 	WARNING: Your install directory contains spaces.  This may break programs/scripts
+19:12:53  [main] 	WARNING: Your install directory contains special characters.  This may break programs/scripts
+19:12:53  [main] 	Checking for prerequisites
+19:13:00  [main] 	All prerequisites found
+19:13:00  [main] 	Initializing Modules
+19:13:00  [Apache] 	Problem detected: Apache Not Found!
+19:13:00  [Apache] 	Disabling Apache buttons
+19:13:00  [Apache] 	Run this program from your XAMPP root directory!
+19:13:00  [mysql] 	Problem detected: MySQL Not Found!
+19:13:00  [mysql] 	Disabling MySQL buttons
+19:13:00  [mysql] 	Run this program from your XAMPP root directory!
+19:13:00  [filezilla] 	Problem detected: FileZilla Not Found!
+19:13:00  [filezilla] 	Disabling FileZilla buttons
+19:13:00  [filezilla] 	Run this program from your XAMPP root directory!
+19:13:00  [mercury] 	Problem detected: Mercury Not Found!
+19:13:00  [mercury] 	Disabling Mercury buttons
+19:13:00  [mercury] 	Run this program from your XAMPP root directory!
+19:13:00  [Tomcat] 	Problem detected: Tomcat Not Found!
+19:13:00  [Tomcat] 	Disabling Tomcat buttons
+19:13:00  [Tomcat] 	Run this program from your XAMPP root directory!
+19:13:00  [Tomcat] 	Problem detected: Required Tool catalina_start.bat Not Found!
+19:13:00  [Tomcat] 	Problem detected: Required Tool catalina_stop.bat Not Found!
+19:13:00  [Tomcat] 	Problem detected: Required Tool catalina_service.bat Not Found!
+19:13:00  [main] 	Starting Check-Timer
+19:13:00  [main] 	Control Panel Ready
+00:01:19  [main] 	Deinitializing Modules
+00:01:19  [main] 	Deinitializing Control Panel
+
